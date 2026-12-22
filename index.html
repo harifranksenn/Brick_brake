@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#3a4361" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111622'/%3E%3Crect x='8' y='10' width='22' height='16' rx='3' fill='%234c5e72'/%3E%3Crect x='34' y='10' width='22' height='16' rx='3' fill='%234c5e72'/%3E%3Ccircle cx='32' cy='44' r='11' fill='%23ff6a1a'/%3E%3Ccircle cx='28.5' cy='40.5' r='3.5' fill='%23ffd27a'/%3E%3C/svg%3E"
+    />
+    <title>Bricks &amp; Balls</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div class="game-frame" id="game-frame">
+        <!-- Top HUD -->
+        <header id="hud-root" class="hud-header" aria-label="Spielstatus"></header>
+
+        <!-- Playfield Canvas -->
+        <main class="playfield-stage" id="playfield-stage">
+          <canvas id="game-canvas" class="game-canvas" aria-label="Bricks and Balls Spielfeld"></canvas>
+          <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+          <div id="aim-cancel-hint" class="aim-cancel-hint" hidden>
+            Nach oben ziehen zum Zielen · Loslassen zum Abbrechen
+          </div>
+        </main>
+
+        <!-- Slate Spacer Band (matches reference screenshots) -->
+        <div class="bottom-spacer" aria-hidden="true"></div>
+
+        <!-- Bottom Action Bar (swaps between Aiming & Firing modes) -->
+        <footer id="bottom-bar-root" class="bottom-bar" aria-label="Power-ups und Aktionen"></footer>
+
+        <!-- Modals Overlay Root -->
+        <div id="modal-root" class="modal-root" hidden></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
